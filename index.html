@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ryuk VPS & Proxy Store</title>
+
+  <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo">R</div>
+
+      <div>
+        <div class="brand-name">RYUK</div>
+        <div class="brand-sub">VPS & Proxy</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="#vps" class="nav-link active">VPS</a>
+      <a href="#proxy" class="nav-link">Proxy</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <span class="status-dot"></span>
+      <span>Online</span>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <header class="topbar">
+      <div class="topbar-left">
+        <h1>Store</h1>
+        <p>Choose a package & contact us</p>
+      </div>
+
+      <a class="btn btn-primary" href="#contact">
+        DM to Buy
+      </a>
+    </header>
+
+    <section class="hero">
+      <div class="hero-card">
+        <h2>Available Hosting ✅</h2>
+
+        <p>
+          Stable, fast, and supported.
+        </p>
+
+        <div class="hero-badges">
+          <span class="pill">Fast activation</span>
+          <span class="pill">Stable connection</span>
+          <span class="pill">Support</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="vps" class="section">
+
+      <div class="section-head">
+        <h2>VPS Packages</h2>
+        <p>Choose your package.</p>
+      </div>
+
+      <div class="grid">
+
+        <div class="card">
+          <div class="card-title">VPS Starter</div>
+
+          <ul class="list">
+            <li>RDP access</li>
+            <li>High uptime</li>
+            <li>Quick setup</li>
+          </ul>
+
+          <button class="btn btn-secondary">
+            Contact
+          </button>
+        </div>
+
+        <div class="card highlight">
+          <div class="card-title">VPS Standard</div>
+
+          <ul class="list">
+            <li>Better performance</li>
+            <li>Stable connection</li>
+            <li>Support available</li>
+          </ul>
+
+          <button class="btn btn-secondary">
+            Contact
+          </button>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="contact" class="section">
+
+      <div class="contact">
+
+        <div class="contact-box">
+
+          <h2>Contact / DM</h2>
+
+          <p>
+            Telegram:
+            <strong>@ryios1</strong>
+          </p>
+
+          <div class="contact-actions">
+
+            <a
+              class="btn btn-primary"
+              href="https://t.me/ryios1"
+              target="_blank">
+
+              Open Telegram
+
+            </a>
+
+            <button class="btn btn-ghost" id="copyText">
+              Copy message
+            </button>
+
+          </div>
+
+<textarea id="msg" class="textarea" readonly>
+Hello! I want to buy a package.
+</textarea>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <footer class="footer">
+      <span>
+        © <span id="year"></span> Ryuk Store
+      </span>
+    </footer>
+
+  </main>
+
+</div>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
